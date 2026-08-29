@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Md. Mahfuzur Rahman | Digital Marketing & Visual Content Creator</title>
+  <meta name="description" content="Portfolio of Md. Mahfuzur Rahman - Digital Marketing Specialist, GA4/GTM Tracking Expert, Video Editor & Graphic Designer." />
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brandDark: '#0F172A',
+            brandCard: '#1E293B',
+            brandCardHover: '#24324D',
+            brandBlue: '#2563EB',
+            brandBlueLight: '#3B82F6',
+            brandAmber: '#F59E0B',
+            brandMuted: '#94A3B8',
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <!-- FontAwesome 6 CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <style>
+    body {
+      background-color: #0F172A;
+      color: #94A3B8;
+      font-family: 'Inter', sans-serif;
+    }
+    ::selection {
+      background-color: #2563EB;
+      color: #FFFFFF;
+    }
+  </style>
+</head>
+<body class="bg-[#0F172A] text-[#94A3B8] font-sans antialiased selection:bg-[#2563EB] selection:text-white">
+
+  <!-- NAVIGATION BAR -->
+  <header class="sticky top-0 z-50 bg-[#0F172A]/90 backdrop-blur-md border-b border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#hero" class="flex items-center gap-2.5 group">
+        <span class="w-9 h-9 rounded-lg bg-gradient-to-br from-blue-600 to-blue-700 text-white font-bold flex items-center justify-center text-sm shadow-md shadow-blue-500/20 group-hover:scale-105 transition-transform">
+          MR
+        </span>
+        <div class="leading-tight">
+          <span class="text-white font-bold tracking-tight text-base block group-hover:text-blue-400 transition-colors">Md. Mahfuzur</span>
+          <span class="text-[11px] text-[#F59E0B] font-medium tracking-wide uppercase block">Marketing & Creatives</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
+        <a href="#services" class="text-slate-300 hover:text-white transition-colors">Services</a>
+        <a href="#skills" class="text-slate-300 hover:text-white transition-colors">Skills</a>
+        <a href="#experience" class="text-slate-300 hover:text-white transition-colors">Experience</a>
+        <a href="#education" class="text-slate-300 hover:text-white transition-colors">Education</a>
+        <a href="#contact" class="text-slate-300 hover:text-white transition-colors">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="#contact" class="inline-flex items-center gap-2 px-4 py-2 text-xs font-semibold text-white bg-blue-600 hover:bg-blue-500 rounded-lg shadow-sm hover:shadow-blue-500/25 transition-all">
+          <i class="fa-solid fa-paper-plane text-xs"></i>
+          <span>Contact Me</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="hero" class="relative pt-12 pb-20 md:pt-20 md:pb-28 overflow-hidden">
+      <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-blue-600/10 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute top-1/3 right-10 w-72 h-72 bg-amber-500/5 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 relative z-10">
+        <div class="max-w-3xl">
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-800/90 border border-slate-700/70 text-xs font-medium text-slate-300 mb-6">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            <span>Available for Freelance & Remote Projects</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-tight mb-4">
+            Md. Mahfuzur Rahman
+          </h1>
+
+          <p class="text-lg sm:text-xl md:text-2xl font-semibold text-blue-400 mb-6 leading-snug">
+            Digital Marketing Specialist & Visual Content Creator
+          </p>
+
+          <p class="text-base sm:text-lg text-slate-400 leading-relaxed mb-8 max-w-2xl">
+            Helping brands grow through targeted marketing strategies, conversion tracking (GA4/GTM), SEO, and compelling visual content (Video & Graphics).
+          </p>
+
+          <!-- Hero CTAs -->
+          <div class="flex flex-wrap items-center gap-4 mb-12">
+            <a href="#contact" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-semibold text-white bg-blue-600 hover:bg-blue-500 rounded-xl shadow-lg shadow-blue-600/20 transition-all hover:scale-[1.02]">
+              <i class="fa-solid fa-envelope"></i>
+              <span>Contact Me</span>
+            </a>
+            <a href="#services" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-semibold text-slate-200 bg-slate-800 hover:bg-slate-700/80 border border-slate-700/80 rounded-xl transition-all hover:scale-[1.02]">
+              <i class="fa-solid fa-layer-group text-slate-400"></i>
+              <span>View Portfolio & Services</span>
+            </a>
+          </div>
+
+          <!-- Metrics Row -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 p-5 rounded-2xl bg-slate-800/50 border border-slate-800 backdrop-blur-sm">
+            <div>
+              <div class="text-2xl font-bold text-white">3+</div>
+              <div class="text-xs text-slate-400 mt-0.5">Years Experience</div>
+            </div>
+            <div>
+              <div class="text-2xl font-bold text-amber-400">3.8x+</div>
+              <div class="text-xs text-slate-400 mt-0.5">Avg. Campaign ROAS</div>
+            </div>
+            <div>
+              <div class="text-2xl font-bold text-blue-400">99%+</div>
+              <div class="text-xs text-slate-400 mt-0.5">Tracking Accuracy</div>
+            </div>
+            <div>
+              <div class="text-2xl font-bold text-white">150+</div>
+              <div class="text-xs text-slate-400 mt-0.5">Creatives Delivered</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CORE SERVICES (4 GRID CARDS) -->
+    <section id="services" class="py-16 md:py-24 border-t border-slate-800/80 bg-slate-900/40">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <span class="text-xs font-bold text-amber-400 tracking-wider uppercase bg-amber-400/10 px-3 py-1 rounded-full border border-amber-400/20">
+            What I Deliver
+          </span>
+          <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-white tracking-tight mt-3">
+            Core Services
+          </h2>
+          <p class="text-slate-400 text-sm sm:text-base mt-2">
+            Integrated growth solutions combining data-driven ad strategy with high-impact visual production.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Card 1: Digital Marketing & Ads -->
+          <div class="p-7 rounded-2xl bg-slate-800/60 border border-slate-700/60 hover:border-blue-500/40 hover:bg-slate-800 transition-all group">
+            <div class="w-12 h-12 rounded-xl bg-blue-600/10 text-blue-400 border border-blue-500/20 flex items-center justify-center text-xl mb-5 group-hover:scale-110 group-hover:bg-blue-600 group-hover:text-white transition-all">
+              <i class="fa-solid fa-bullhorn"></i>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2">Digital Marketing & Ads</h3>
+            <p class="text-slate-400 text-sm mb-5 leading-relaxed">
+              Performance-driven Facebook & Meta ad campaigns tailored to generate high-quality leads, lower cost per acquisition, and scale business revenue.
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 text-xs rounded-md bg-slate-700/50 text-slate-300 border border-slate-600/40">Facebook Ads</span>
+              <span class="px-2.5 py-1 text-xs rounded-md bg-slate-700/50 text-slate-300 border border-slate-600/40">Lead Gen</span>
+              <span class="px-2.5 py-1 text-xs rounded-md bg-slate-700/50 text-slate-300 border border-slate-600/40">Retargeting</span>
+              <span class="px-2.5 py-1 text-xs rounded-md bg-slate-700/50 text-slate-300 border border-slate-600/40">Audience Research</span>
+            </div>
+          </div>
+
+          <!-- Card 2: Analytics & Tracking -->
+          <div class="p-7 rounded-2xl bg-slate-800/60 border border-slate-700/60 hover:border-amber-500/40 hover:bg-slate-800 transition-all group">
+            <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 border border-amber-500/20 flex items-center justify-center text-xl mb-5 group-hover:scale-110 group-hover:bg-amber-500 group-hover:text-slate-950 transition-all">
+              <i class="fa-solid fa-chart-line"></i>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2">Analytics & Tracking</h3>
+            <p class="text-slate-400 text-sm mb-5 leading-relaxed">
+              Advanced measurement infrastructure with server-side CAPI, Google Tag Manager, and GA4 for bulletproof conversion attribution and zero data loss.
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 text-xs rounded-md bg-slate-700/50 text-slate-300 border border-slate-600/40">GA4 Setup</span>
+              <span class="px-2.5 py-1 text-xs rounded-md bg-slate-700/50 text-slate-300 border border-slate-600/40">GTM</span>
+              <span class="px-2.5 py-1 text-xs rounded-md bg-slate-700/50 text-slate-300 border border-slate-600/40">Server-side Tracking</span>
+              <span class="px-2.5 py-1 text-xs rounded-md bg-slate-700/50 text-slate-300 border border-slate-600/40">Meta Pixel CAPI</span>
+            </div>
+          </div>
+
+          <!-- Card 3: Video Editing & Motion Graphics -->
+          <div class="p-7 rounded-2xl bg-slate-800/60 border border-slate-700/60 hover:border-blue-500/40 hover:bg-slate-800 transition-all group">
+            <div class="w-12 h-12 rounded-xl bg-blue-600/10 text-blue-400 border border-blue-500/20 flex items-center justify-center text-xl mb-5 group-hover:scale-110 group-hover:bg-blue-600 group-hover:text-white transition-all">
+              <i class="fa-solid fa-film"></i>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2">Video Editing & Motion Graphics</h3>
+            <p class="text-slate-400 text-sm mb-5 leading-relaxed">
+              Fast-paced, high-retention video creatives designed specifically for Reels, TikTok, YouTube Shorts, and paid social promos with kinetic captions.
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 text-xs rounded-md bg-slate-700/50 text-slate-300 border border-slate-600/40">Social Media Ads</span>
+              <span class="px-2.5 py-1 text-xs rounded-md bg-slate-700/50 text-slate-300 border border-slate-600/40">Reels & Shorts</span>
+              <span class="px-2.5 py-1 text-xs rounded-md bg-slate-700/50 text-slate-300 border border-slate-600/40">Promo Videos</span>
+              <span class="px-2.5 py-1 text-xs rounded-md bg-slate-700/50 text-slate-300 border border-slate-600/40">Motion Graphics</span>
+            </div>
+          </div>
+
+          <!-- Card 4: Graphic Design & Branding -->
+          <div class="p-7 rounded-2xl bg-slate-800/60 border border-slate-700/60 hover:border-amber-500/40 hover:bg-slate-800 transition-all group">
+            <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 border border-amber-500/20 flex items-center justify-center text-xl mb-5 group-hover:scale-110 group-hover:bg-amber-500 group-hover:text-slate-950 transition-all">
+              <i class="fa-solid fa-palette"></i>
+            </div>
+            <h3 class="text-xl font-bold text-white mb-2">Graphic Design & Branding</h3>
+            <p class="text-slate-400 text-sm mb-5 leading-relaxed">
+              Scroll-stopping visual assets, multi-slide educational carousels, and cohesive branding collaterals that command attention and boost click-through rates.
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-2.5 py-1 text-xs rounded-md bg-slate-700/50 text-slate-300 border border-slate-600/40">Social Media Creatives</span>
+              <span class="px-2.5 py-1 text-xs rounded-md bg-slate-700/50 text-slate-300 border border-slate-600/40">Ad Design</span>
+              <span class="px-2.5 py-1 text-xs rounded-md bg-slate-700/50 text-slate-300 border border-slate-600/40">Carousel Posts</span>
+              <span class="px-2.5 py-1 text-xs rounded-md bg-slate-700/50 text-slate-300 border border-slate-600/40">Brand Identity</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS & EXPERTISE -->
+    <section id="skills" class="py-16 md:py-24 border-t border-slate-800/80">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <span class="text-xs font-bold text-blue-400 tracking-wider uppercase bg-blue-500/10 px-3 py-1 rounded-full border border-blue-500/20">
+            Capabilities
+          </span>
+          <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-white tracking-tight mt-3">
+            Skills & Expertise
+          </h2>
+          <p class="text-slate-400 text-sm sm:text-base mt-2">
+            Categorized competency badges across performance media and modern creative production.
+          </p>
+        </div>
+
+        <!-- 6 Categorized Badges -->
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 mb-10">
+          <div class="p-4 rounded-xl bg-slate-800/70 border border-slate-700/70 text-center hover:border-blue-500 transition-colors">
+            <i class="fa-brands fa-facebook text-blue-500 text-2xl mb-2 block"></i>
+            <span class="text-xs font-semibold text-white">Facebook Ads</span>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-800/70 border border-slate-700/70 text-center hover:border-blue-500 transition-colors">
+            <i class="fa-solid fa-code text-amber-400 text-2xl mb-2 block"></i>
+            <span class="text-xs font-semibold text-white">GTM & GA4 Tracking</span>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-800/70 border border-slate-700/70 text-center hover:border-blue-500 transition-colors">
+            <i class="fa-solid fa-magnifying-glass text-emerald-400 text-2xl mb-2 block"></i>
+            <span class="text-xs font-semibold text-white">SEO</span>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-800/70 border border-slate-700/70 text-center hover:border-blue-500 transition-colors">
+            <i class="fa-solid fa-video text-rose-400 text-2xl mb-2 block"></i>
+            <span class="text-xs font-semibold text-white">Video Editing</span>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-800/70 border border-slate-700/70 text-center hover:border-blue-500 transition-colors">
+            <i class="fa-solid fa-pen-nib text-purple-400 text-2xl mb-2 block"></i>
+            <span class="text-xs font-semibold text-white">Graphic Design</span>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-800/70 border border-slate-700/70 text-center hover:border-blue-500 transition-colors">
+            <i class="fa-solid fa-wand-magic-sparkles text-amber-400 text-2xl mb-2 block"></i>
+            <span class="text-xs font-semibold text-white">AI Content Creation</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE & TRAINING (TIMELINE LAYOUT) -->
+    <section id="experience" class="py-16 md:py-24 border-t border-slate-800/80 bg-slate-900/40">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <span class="text-xs font-bold text-amber-400 tracking-wider uppercase bg-amber-400/10 px-3 py-1 rounded-full border border-amber-400/20">
+            Career Journey
+          </span>
+          <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-white tracking-tight mt-3">
+            Experience & Professional Training
+          </h2>
+        </div>
+
+        <div class="relative max-w-3xl mx-auto pl-6 sm:pl-8 border-l-2 border-slate-800 space-y-10">
+          
+          <!-- Experience Item 1 -->
+          <div class="relative group">
+            <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-blue-600 border-4 border-[#0F172A]"></div>
+            <div class="p-6 rounded-2xl bg-slate-800/60 border border-slate-700/60 hover:border-blue-500/40 transition-all">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <span class="text-xs font-bold text-blue-400 uppercase tracking-wide bg-blue-500/10 px-2.5 py-0.5 rounded-full">
+                  Work Experience
+                </span>
+                <span class="text-xs text-slate-400 font-medium">2023 — Present</span>
+              </div>
+              <h3 class="text-lg sm:text-xl font-bold text-white">Digital Marketing Specialist</h3>
+              <p class="text-slate-300 text-xs sm:text-sm font-medium mb-3">Independent Consultant & Campaign Partner</p>
+              <p class="text-slate-400 text-sm leading-relaxed">
+                Managed multi-channel campaigns, lead gen, and advanced tracking setup across diverse client verticals with proven ROAS scaling.
+              </p>
+            </div>
+          </div>
+
+          <!-- Training 1: Fahimul Islam Khan -->
+          <div class="relative group">
+            <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-amber-500 border-4 border-[#0F172A]"></div>
+            <div class="p-6 rounded-2xl bg-slate-800/60 border border-slate-700/60 hover:border-amber-500/40 transition-all">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <span class="text-xs font-bold text-amber-400 uppercase tracking-wide bg-amber-500/10 px-2.5 py-0.5 rounded-full">
+                  Professional Masterclass
+                </span>
+                <span class="text-xs text-slate-400 font-medium">2025</span>
+              </div>
+              <h3 class="text-base sm:text-lg font-bold text-white">Advanced Facebook Marketing (Browser & Server-Side Tracking)</h3>
+              <p class="text-amber-300 text-xs sm:text-sm font-medium mb-2">Instructor: Fahimul Islam Khan</p>
+              <p class="text-slate-400 text-sm leading-relaxed">
+                Server-side Meta Pixel CAPI, Stape.io cloud tagging servers, Event Deduplication, and iOS 14.5+ attribution recovery.
+              </p>
+            </div>
+          </div>
+
+          <!-- Training 2: SR Dream IT -->
+          <div class="relative group">
+            <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-amber-500 border-4 border-[#0F172A]"></div>
+            <div class="p-6 rounded-2xl bg-slate-800/60 border border-slate-700/60 hover:border-amber-500/40 transition-all">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <span class="text-xs font-bold text-amber-400 uppercase tracking-wide bg-amber-500/10 px-2.5 py-0.5 rounded-full">
+                  AI Specialization
+                </span>
+                <span class="text-xs text-slate-400 font-medium">2025</span>
+              </div>
+              <h3 class="text-base sm:text-lg font-bold text-white">AI Content Creation</h3>
+              <p class="text-amber-300 text-xs sm:text-sm font-medium mb-2">SR Dream IT, Batch 92</p>
+              <p class="text-slate-400 text-sm leading-relaxed">
+                Prompt engineering, automated copywriting workflows, high-retention video scripting, and rapid creative asset scaling.
+              </p>
+            </div>
+          </div>
+
+          <!-- Training 3: As-Sunnah Skill Development Institute -->
+          <div class="relative group">
+            <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-blue-600 border-4 border-[#0F172A]"></div>
+            <div class="p-6 rounded-2xl bg-slate-800/60 border border-slate-700/60 hover:border-blue-500/40 transition-all">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <span class="text-xs font-bold text-blue-400 uppercase tracking-wide bg-blue-500/10 px-2.5 py-0.5 rounded-full">
+                  Comprehensive Program
+                </span>
+                <span class="text-xs text-slate-400 font-medium">Professional Course</span>
+              </div>
+              <h3 class="text-base sm:text-lg font-bold text-white">Comprehensive Digital Marketing, Graphic Design & Video Editing</h3>
+              <p class="text-blue-300 text-xs sm:text-sm font-medium mb-2">As-Sunnah Skill Development Institute</p>
+              <p class="text-slate-400 text-sm leading-relaxed">
+                Multi-disciplinary training covering digital advertising strategy, Adobe Photoshop & Illustrator, and Premiere Pro video editing.
+              </p>
+            </div>
+          </div>
+
+          <!-- Training 4: Outsourcing BD Institute -->
+          <div class="relative group">
+            <div class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-4 h-4 rounded-full bg-slate-600 border-4 border-[#0F172A]"></div>
+            <div class="p-6 rounded-2xl bg-slate-800/60 border border-slate-700/60 hover:border-slate-500 transition-all">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <span class="text-xs font-bold text-slate-300 uppercase tracking-wide bg-slate-700/50 px-2.5 py-0.5 rounded-full">
+                  Foundational Diploma
+                </span>
+                <span class="text-xs text-slate-400 font-medium">2022 — 2023</span>
+              </div>
+              <h3 class="text-base sm:text-lg font-bold text-white">Diploma in Digital Marketing</h3>
+              <p class="text-slate-300 text-xs sm:text-sm font-medium mb-2">Outsourcing BD Institute</p>
+              <p class="text-slate-400 text-sm leading-relaxed">
+                Foundational digital marketing, Search Engine Optimization (SEO), Social Media Marketing (SMM), and freelance client delivery.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION & LANGUAGES -->
+    <section id="education" class="py-16 md:py-24 border-t border-slate-800/80">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <span class="text-xs font-bold text-blue-400 tracking-wider uppercase bg-blue-500/10 px-3 py-1 rounded-full border border-blue-500/20">
+            Background
+          </span>
+          <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-white tracking-tight mt-3">
+            Education & Languages
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          <!-- Education -->
+          <div class="p-8 rounded-2xl bg-slate-800/50 border border-slate-700/60">
+            <div class="w-12 h-12 rounded-xl bg-blue-600/10 text-blue-400 border border-blue-500/20 flex items-center justify-center text-xl mb-6">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <span class="text-xs font-bold text-blue-400 uppercase tracking-wide">Academic Degree</span>
+            <h3 class="text-xl sm:text-2xl font-bold text-white mt-1 mb-2">
+              Dawra-e-Hadith (Takmil)
+            </h3>
+            <p class="text-amber-400 text-sm font-semibold mb-3">
+              MA Equivalent in Islamic Studies & Classical Arabic
+            </p>
+            <p class="text-slate-300 text-sm font-medium mb-4 flex items-center gap-2">
+              <i class="fa-solid fa-landmark text-slate-400 text-xs"></i>
+              <span>Darul Uloom Mueenul Islam, Arabic University, Chittagong</span>
+            </p>
+            <p class="text-slate-400 text-sm leading-relaxed">
+              Rigorous academic discipline developing deep research methodology, linguistic analysis, structural reasoning, and high ethical standards.
+            </p>
+          </div>
+
+          <!-- Languages -->
+          <div class="p-8 rounded-2xl bg-slate-800/50 border border-slate-700/60">
+            <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 border border-amber-500/20 flex items-center justify-center text-xl mb-6">
+              <i class="fa-solid fa-earth-asia"></i>
+            </div>
+            <span class="text-xs font-bold text-amber-400 uppercase tracking-wide">Communication</span>
+            <h3 class="text-xl sm:text-2xl font-bold text-white mt-1 mb-6">
+              Language Proficiency
+            </h3>
+
+            <div class="space-y-4">
+              <div>
+                <div class="flex justify-between items-center text-sm font-medium mb-1.5">
+                  <span class="text-white font-semibold">Bengali</span>
+                  <span class="text-xs font-bold text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded">Native</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-slate-700/50 overflow-hidden">
+                  <div class="h-full bg-emerald-500 rounded-full" style="width: 100%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between items-center text-sm font-medium mb-1.5">
+                  <span class="text-white font-semibold">English</span>
+                  <span class="text-xs font-bold text-blue-400 bg-blue-500/10 px-2 py-0.5 rounded">Professional Proficiency</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-slate-700/50 overflow-hidden">
+                  <div class="h-full bg-blue-500 rounded-full" style="width: 85%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between items-center text-sm font-medium mb-1.5">
+                  <span class="text-white font-semibold">Urdu</span>
+                  <span class="text-xs font-bold text-amber-400 bg-amber-500/10 px-2 py-0.5 rounded">Intermediate</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-slate-700/50 overflow-hidden">
+                  <div class="h-full bg-amber-500 rounded-full" style="width: 75%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between items-center text-sm font-medium mb-1.5">
+                  <span class="text-white font-semibold">Arabic</span>
+                  <span class="text-xs font-bold text-slate-300 bg-slate-700/50 px-2 py-0.5 rounded">Basic</span>
+                </div>
+                <div class="w-full h-2 rounded-full bg-slate-700/50 overflow-hidden">
+                  <div class="h-full bg-slate-400 rounded-full" style="width: 65%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER / CONTACT SECTION -->
+    <section id="contact" class="py-16 md:py-24 border-t border-slate-800 bg-[#0B1120]">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <span class="text-xs font-bold text-emerald-400 tracking-wider uppercase bg-emerald-500/10 px-3 py-1 rounded-full border border-emerald-500/20">
+            Get In Touch
+          </span>
+          <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-white tracking-tight mt-3">
+            Let's Grow Your Brand Together
+          </h2>
+          <p class="text-slate-400 text-sm sm:text-base mt-2">
+            Have a project in mind or want to audit your marketing & tracking setup? Reach out today.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto mb-12">
+          <!-- Email -->
+          <a href="mailto:mahfuz7344@gmail.com" class="p-6 rounded-2xl bg-slate-800/60 border border-slate-700/60 hover:border-blue-500 hover:bg-slate-800 text-center transition-all group">
+            <div class="w-12 h-12 rounded-xl bg-blue-600/10 text-blue-400 border border-blue-500/20 flex items-center justify-center text-xl mx-auto mb-4 group-hover:scale-110 group-hover:bg-blue-600 group-hover:text-white transition-all">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <span class="text-xs font-bold text-slate-400 uppercase tracking-wider block mb-1">Email Address</span>
+            <span class="text-sm font-semibold text-white group-hover:text-blue-400 transition-colors break-all">mahfuz7344@gmail.com</span>
+          </a>
+
+          <!-- Phone / WhatsApp -->
+          <a href="https://wa.me/8801602304358" target="_blank" rel="noopener noreferrer" class="p-6 rounded-2xl bg-slate-800/60 border border-slate-700/60 hover:border-emerald-500 hover:bg-slate-800 text-center transition-all group">
+            <div class="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 flex items-center justify-center text-xl mx-auto mb-4 group-hover:scale-110 group-hover:bg-emerald-500 group-hover:text-slate-950 transition-all">
+              <i class="fa-solid fa-phone"></i>
+            </div>
+            <span class="text-xs font-bold text-slate-400 uppercase tracking-wider block mb-1">Phone / WhatsApp</span>
+            <span class="text-sm font-semibold text-white group-hover:text-emerald-400 transition-colors font-mono">+880 1602-304358</span>
+          </a>
+
+          <!-- Location -->
+          <div class="p-6 rounded-2xl bg-slate-800/60 border border-slate-700/60 text-center">
+            <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-400 border border-amber-500/20 flex items-center justify-center text-xl mx-auto mb-4">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <span class="text-xs font-bold text-slate-400 uppercase tracking-wider block mb-1">Location</span>
+            <span class="text-sm font-semibold text-white">Dhaka, Bangladesh</span>
+            <span class="text-[11px] text-amber-400 block mt-0.5 font-medium">Open to Remote Opportunities</span>
+          </div>
+        </div>
+
+        <!-- Social Links -->
+        <div class="max-w-md mx-auto flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a href="https://linkedin.com/in/freelancermahfuz24/" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-[#0A66C2] hover:bg-[#004182] text-white text-xs font-bold transition-all shadow-md">
+            <i class="fa-brands fa-linkedin text-sm"></i>
+            <span>LinkedIn: freelancermahfuz24</span>
+          </a>
+          <a href="https://facebook.com/FreelancerMahfuz24" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-[#1877F2] hover:bg-[#0d65d9] text-white text-xs font-bold transition-all shadow-md">
+            <i class="fa-brands fa-facebook text-sm"></i>
+            <span>Facebook: @FreelancerMahfuz24</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="py-8 border-t border-slate-800/80 bg-[#090D16] text-center text-xs text-slate-500">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2">
+        <span class="font-bold text-white">Md. Mahfuzur Rahman</span>
+        <span>•</span>
+        <span>Digital Marketing Specialist & Visual Content Creator</span>
+      </div>
+      <div>
+        &copy; 2025 All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
